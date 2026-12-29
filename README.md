@@ -28,7 +28,9 @@ Cool
 
 # How to install (how to run the install.sh file)
 
-Clone the repository (look up how to do this if you dont know)
+Clone the repository, `cd` to the path you want Boo installed (Ex. `cd ~/Downloads`) 
+
+Copy the repo URL by clicking the green button at the top of the page, and run `git clone repo-url` (Replace `repo-url` with the real repo URL, dumbass)
 
 Open the path of the boo folder in your terminal (Ex. `cd ~/boo`)
 
